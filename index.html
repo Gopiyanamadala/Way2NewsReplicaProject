@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" 
+    referrerpolicy="no-referrer" />
+    <style>
+        body{
+            margin: 0%;
+        }
+        .nav-bar{
+            display: flex;
+            height:12vh;
+            align-items: center;
+            background-color:rgba(0, 0, 0, 0.95);
+            padding: 0%;
+            margin-bottom:0%;
+            position: sticky;
+            top: 0%;
+            
+        }
+        .nav-bar img{
+            margin-left:7%;
+            padding: 17px;
+            border-left: 1px solid rgb(56, 55, 55);
+            margin-right:10%;
+        }
+        .nav-links{
+             display: flex;
+            align-items: center;
+            border-right: 1px solid  rgb(56, 55, 55);
+            height:100px;
+        }
+        .nav-bar a{
+            font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            font-size:0.9rem;
+            text-decoration: none;
+            font-weight:600;
+            text-align: center;
+            font-stretch: condensed;
+            color: white;
+            margin-right:10px;
+        }
+        .nav-socialmedia{
+             display: flex;
+            align-items: center;
+            border-right: 1px solid  rgb(56, 55, 55);
+            height:100px;
+            margin-left: 20px;
+            
+        }
+        .nav-socialmedia a{
+            padding:13px 15px;
+            border-radius:25px;
+            font: size 0.9rem;;
+            background-color: white;
+            color: black;
+            font-weight: bold;
+        }
+        .nav-socialmedia i{
+            color: white;
+            margin-right:10px;
+        }
+        .section-1{
+            display: block;
+            margin-top:-20px;
+            height: 57vh;
+            background-image: url("https://www.way2news.com/images/banner2.gif");
+            background-repeat: no-repeat;
+            background-size: cover;
+            text-transform: uppercase;
+            color: white;
+            text-align: center;
+            font-family: sans-serif;
+             font-stretch: condensed;
+          
+        }
+        .section-1 h3{
+            padding-top:100px;
+            letter-spacing: 6px;
+            font-size:1.2rem;
+              font-weight:600;
+              margin-bottom: 0.5%;
+        }
+        .section-1 h1{
+            margin-top: 0%;
+            font-size: 2.9rem;
+            font-weight:bolder;
+           
+        }
+        .section-1-sub img{
+            margin:2% 1%;
+        }
+         .section-2{
+            text-align: center;
+            margin-top: -100px;
+            margin-bottom: 0%;
+            padding: 0%;
+            
+        }
+        .section-2-1,.section-2-2{
+            display: flex;
+            justify-content: space-around;
+            top: 55%;
+            width: 40vw;
+            height:80vh;
+        }
+        .img11,.img21{
+            margin-left: 30%;
+        }
+        .section-2-1 img,.section-2-2 img{
+            height:55vh;
+            margin-right:14%;
+            border: 10px solid black;
+            border-bottom: 40px solid black;
+            border-radius:15px;
+            box-shadow: 2px 2px 20px 2px rgba(0, 0, 0, 0.4);
+        }
+        .section-2-1-telugu-card,.section-2-2-malayalam-card{
+            margin-top: 10%;
+        }
+        .section-2 h3{
+            margin-top: 0px;
+             font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            font-size:1.7rem;
+            font-weight: 500;
+            font-stretch: condensed;
+        }
+        .section-2-2{
+            margin-top: 5%;
+        }
+        .section-3{
+            margin-top:-300px;
+            text-align: center;
+            background-color:#1f2020;
+        }
+        .section-3 h2{
+            padding-top:21%;
+             font-family:Arial, sans-serif;
+             font-stretch: condensed;
+             font-weight:lighter;
+             font-size: 2rem;
+             text-align: center;
+             color: white;
+        }
+        .sectin-3-1{
+             display: flex;
+            justify-content: left;
+            flex-wrap: wrap;
+             gap: 60px;
+            margin-left:14%;
+        }
+        .sectin-3-1-stats{
+            margin-left:7%;
+        }
+        .sectin-3-1 h1{
+             color: #ffb327;
+            font-family: sans-serif;
+            font-weight: bold;
+            font-size: 3rem;
+            margin-bottom: 0px;
+        }
+        .sectin-3-1 p{
+            font-size: 1rem;
+            font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            font-stretch: condensed;
+            margin-top: 10px;
+            color: #ccc;
+            letter-spacing: 1px;
+        }
+        .sectin-3-1-h2{
+            margin-top:-16%;
+        }
+        .section-3-2{
+            padding-bottom:3%;
+        }
+        .section-4{
+            width:100%;
+        }
+        .section-4 h1,table{
+            margin-left: 7%;
+        }
+        .section-4 h1{
+            font-size: 1.9rem;
+            font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            text-transform: uppercase;
+            font-weight: 300;
+            font-stretch: condensed;
+        }
+        .section-4-table{
+            text-align:left;
+            width:83%;
+        }
+        .section-4-table img{
+            margin-bottom:5px;
+        }
+        .section-4-table,td{
+            border: 1px solid black;
+            border-collapse: collapse;
+            
+        }
+        .section-4-table td{
+            padding: 3% 0% 4% 4%;
+        }
+        .section-4-table h3,p{
+            
+            font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            
+        }
+        .section-4-table h3{
+            font-size:1rem;
+            font-weight: bold;
+            font-stretch: condensed;
+            text-transform: uppercase;
+        }
+        .section-4-table p{
+            margin-top: 0%;
+            font-size: 0.9rem;
+        }
+        .section-4-table-row2  td{
+            padding: 3% 3% 8% 4%;
+        }
+        .section-5{
+            color: white;
+            background-color: black;
+            display: flex;
+            align-items:center;
+        }
+        .section-5-1{
+            margin-left:10%;
+        }
+        .section-5-1 h2,p,h4{
+            font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            font-stretch: condensed;
+        }
+        .section-5-1 h2{
+            font-size: 2.5rem;
+            font-weight: lighter;
+        }
+        .section-5-1 p{
+            font-size:1.2rem;
+            letter-spacing: 1px;
+            font-weight: lighter;
+        }
+        .section-5-phone{
+            margin-top: -5%;
+            margin-left:35%;
+        }
+        .section-6{
+            background-color:black;
+            /* background-image: url("https://www.way2news.com/images/flip-bg.png"); */
+            /* background-repeat: no-repeat;
+            background-size: cover; */
+        }
+        .section-6 img{
+            width: 100%;
+        }
+        .section-7 h1{
+            text-align: center;
+             font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            font-stretch: condensed;
+            font-size: 2.5rem;
+            font-weight: lighter;
+            padding:20px;
+        }
+        .section-7-1{
+            display: flex;
+            justify-content:center;
+            
+        }
+        .section-7-1 img{
+            width:100%;
+        }
+        .section-7-c1,.section-7-c2,.section-7-c3{
+            box-shadow: 1px 1px 7px 1px rgba(0, 0, 0, 0.2);
+            width: 26%;
+            margin-right: 35px;
+            margin-bottom:50px;
+        }
+        .section-7-c1,.section-7-c2,.section-7-c3,a{
+            
+            text-decoration: none;
+            color: black;
+             font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            font-stretch: condensed;
+        }
+         .section-7-c1 h4,.section-7-c2 h4,.section-7-c3 h4{
+            font-weight: bold;
+            letter-spacing:-0.2px;
+         }
+         .section-7-c1 p,.section-7-c2 p,.section-7-c3 p{
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin: 0%;
+         }
+         .section-7-a-content{
+           padding: 20px;
+           letter-spacing:0px;
+         }
+         .section-7-a-content:active{
+            text-decoration: underline;
+         }
+         .section-8{
+            background-color: #1f2020;
+            color: white;
+            padding-bottom: 30px;
+         }
+         .section-8 h3{
+            font-size: 1.7rem;
+            text-align: center;
+            padding-top: 8%;
+             color: #ffb327;
+             font-family: Copperplate, Papyrus, fantasy;
+         }
+         .section-8 h1{
+            text-align: center;
+            font-size: 2.2rem;
+            font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            font-stretch: condensed;
+            font-weight: lighter;
+         }
+         .section-8-cards{
+             display: flex;
+             justify-content: center;
+         }
+         .section-8-1{
+            padding:0% 0%;
+         }
+         .section-8-comp{
+            display: flex;
+            justify-content: left;
+            margin:10% 5%;
+         }
+         .section-8-comp img{
+            width:225px;
+            margin-right:20px;
+            border: 1px solid white;
+         }
+         .section-8-comp h4{
+            font-size: 1.2rem;
+            font-weight: normal;
+            width:450px;
+            text-align: left;
+         }
+         .section-8-comp p{
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: #d4d4d4;
+            font-stretch:normal;
+         }
+         .section-8 button{
+            font-size: 1rem;
+            height:40px;
+            margin-left: 45%;
+            padding: 15px 20px 30px 20px;
+            background-color: #1f2020;
+            color: white;
+            border: 1px solid white;
+         }
+         .section-8 button:hover{
+            border:1px solid #ffb327;
+        }
+        .section-9{
+            padding: 10% 20%;
+            background-color: whitesmoke;
+            text-align: center;
+        }
+        .section-9-1{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .section-9-1 i{
+        }
+        .section-9 h3{
+            
+            font-family:'Montserrat', Helvetica,Arial, sans-serif;
+            font-stretch: condensed;
+            font-size: 2rem;
+            font-weight: lighter;
+        }
+        .section-9-1 p{
+            margin-top:3%;
+            font-size: 1.5rem;
+            font-weight: lighter;
+        }
+        .section-10{
+            display: flex;
+            padding: 5% 9% 4% 9%;
+            justify-content: space-evenly;
+             font-family:'Montserrat', Helvetica,Arial, sans-serif;
+        }
+        .section-10-1,.section-10-2{
+            padding:5%;
+        }
+        .section-10-1 h1{
+            font-size: 1.7rem;
+            text-transform: uppercase;
+            margin-bottom: -1%;
+        }
+        .section-10-1 h3{
+            font-size:1.1rem;
+            font-weight: lighter;
+        }
+        .section-10-2 h3{
+            font-weight: lighter;
+            margin-bottom: 0%;
+        }
+        .section-11{
+            background-color: black;
+            padding: 0.8%;
+            color: white;
+            text-align: center;
+              font-family:'Montserrat', Helvetica,Arial, sans-serif;
+              font-weight: lighter;
+              font-size:1rem;
+        }
+        .section-11 a{
+            color: #2359a3;
+            border-right: 1px solid  #2359a3;
+            padding-right:3px;
+        }
+        .section-11 i{
+            padding-right:5px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav-bar">
+        <img src="https://www.way2news.com/images/logo.svg" alt="">
+        <div class="nav-links">
+            <a href="">HOME</a>
+            <a href="">LANGUAGES</a>
+            <a href="">FEATURES</a>
+            <a href="">APP TOUR</a>
+            <a href="">BLOG</a>
+            <a href="">MEDIA</a>
+            <a href="">CAREERS</a>
+            <a href="">EVENTS</a>
+            <a href="">CONTACT US</a>
+        </div>
+        <div class="nav-socialmedia">
+            <a href="">GET APP NOW</a>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+    </nav>
+    <div class="section-1">
+        <h3>News paane ka desi andaaz</h3>
+        <h1>India's #1 Hyperlocal Short news app</h1>
+        <div class="section-1-sub">
+            <img src="https://www.way2news.com/images/app-store.png" alt="">
+            <img src="https://www.way2news.com/images/play-store.png" alt="">
+        </div>
+    </div>
+    <div class="section-2">
+        <div class="section-2-1">
+            <img src="https://www.way2news.com/images/hindi.png" alt="" class="img11">
+            <img src="https://www.way2news.com/images/bangla.png" alt="">
+            <img src="https://www.way2news.com/images/telugu.png" alt="" class="section-2-1-telugu-card">
+            <img src="https://www.way2news.com/images/tamil.png" alt="">
+        </div>
+        <h3>One App - Eight languages.</h3>
+        <h3>Read news in your preferred language.</h3>
+        <div class="section-2-2">
+            <img src="https://www.way2news.com/images/kannada.png" alt="" class="img21">
+            <img src="https://www.way2news.com/images/malayalam.png" alt="" class="section-2-2-malayalam-card">
+            <img src="https://www.way2news.com/images/gujarathi.png" alt="" >
+            <img src="https://www.way2news.com/images/marathi.png" alt="">
+        </div>
+    </div>
+   <div class="section-3">
+     <h2>Way2News, India's largest hyperlocal news app covers news from 400 <br> districts and generating more than 4
+         billion screen views every month - that's <br>3 times the entire Indian population.</h2>
+         <div class="sectin-3-1">
+            <div>
+                <h1>416138</h1>
+                <p>Mandal stories</p>
+            </div>
+             <div class="sectin-3-1-stats">
+                <h1>240922</h1>
+                <p>District stories</p>
+            </div>
+            <div class="sectin-3-1-stats">
+                <h1>110000</h1>
+                <p>Village stories</p>
+            </div>
+            <div class="sectin-3-1-stats">
+                <h1>40000</h1>
+                <p>Contributors</p>
+            </div>
+         </div>
+         <h2 class="sectin-3-1-h2">Stay up-to-date with news around the world,<br>
+         in your favourite language.</h2>
+        <div class="section-3-2">
+            <a href=""><img src="https://www.way2news.com/images/app-store2.png" alt=""></a>
+            <a href=""><img src="https://www.way2news.com/images/play-store2.png" alt=""></a>
+        </div>
+   </div>
+   <div class="section-4">
+        <h1>FEATURES</h1>
+        <table class="section-4-table">
+           <tr>
+                <td>
+                    <img src="https://www.way2news.com/images/share.png" alt="">
+                <div>
+                    <h3>News Sharing</h3>
+                    <p>Let your friends read the news you <br>intend to share with them.</p>
+                </div>
+                </td>
+                <td>
+                    <img src="https://www.way2news.com/images/magazine.png" alt="">
+                <div>
+                    <h3>Magazines</h3>
+                    <p>Travel, Health, Finance & many <br>more- Pick Magazines of your <br>favourite topic and lay back to <br> read.</p>
+                    </div>
+                </td>
+                <td>
+                    <img src="https://www.way2news.com/images/category.png" alt="">
+                <div>
+                    <h3>Categories</h3>
+                    <p>Cinema, Business or sports, read <br>the News from the category of <br>your preference.</p>
+                </div>
+                </td>
+                <td>
+                    <img src="https://www.way2news.com/images/nightmode.png" alt="">
+                <div>
+                    <h3>Night Mode</h3>
+                    <p>Reading in dark? Then make it <br>better for your eyes with 'Night <br>Mode'.</p>
+                </div>
+                </td>
+                
+            </tr>
+            <tr class="section-4-table-row2">
+               <td>
+                    <img src="https://www.way2news.com/images/flip.png" alt="">
+                <div>
+                    <h3>Flip Experience</h3>
+                    <p>Read the News articles at ease by <br>just flipping them up and down.</p>
+                    </div>
+                </td>
+                <td>
+                    <img src="https://www.way2news.com/images/polls.png" alt="">
+                <div>
+                    <h3>Polls</h3>
+                    <p>Participate in Polls on different <br>issues and contribute your opinion <br>to country wide taken stats.</p>
+                </div>
+                </td>
+                <td>
+                    <img src="https://www.way2news.com/images/buzz.png" alt="">
+                <div>
+                    <h3>Top Buzz</h3>
+                    <p>Read the most trendy and widely <br>shared flips from 'Top Buzz'.</p>
+                </div>
+                </td>
+                <td>
+                    <img src="https://www.way2news.com/images/bookmark.png" alt="">
+                <div>
+                    <h3>Bookmark</h3>
+                    <p>Save the articles you want to <br>revisit by adding them to 'My <br>bookmarks'.</p>
+                </div>
+                </td>
+            </tr>
+        </table>
+   </div>
+   <div class="section-5">
+    <div class="section-5-1">
+        <h2>Read news you love the <br>most.</h2>
+    <p>Way2News brings real time news. We understand your <br>reading preference and promise to deliver personalized <br>news flips.</p>
+    <div>
+        <h4>  Available on</h4>
+        <div>
+            <a href=""><img src="https://www.way2news.com/images/app-store2.png" alt=""></a>
+            <a href=""><img src="https://www.way2news.com/images/play-store2.png" alt=""></a>
+        </div>
+    </div>
+    </div>
+    <img src="https://www.way2news.com/images/flip2.png" alt="" class="section-5-phone">
+   </div>
+   <div class="section-6">
+      <img src="https://www.way2news.com/images/flip-bg.png" alt="">
+   </div>
+   <div class="section-7">
+    <h1>Blog</h1>
+    <div class="section-7-1">
+        <div class="section-7-c1">
+            <img src="https://blog.way2news.com/wp-content/uploads/2023/12/1_v9Wrb_nZdNCALXXpX9TI4w.webp" alt="">
+            <a href="" style="display: flex; justify-content: space-between;"> <h4 style="font-weight: 100; border-left: 5px solid #ffb327; padding-left: 10px;">by Way2News</h4><p style="margin-top: 25px; font-weight: 100;font-size:0.9rem; padding-right: 20px;">December 18, 2023</p></a>
+            <div  class="section-7-a-content">
+                <a href="">
+                <h2>Are 'News' transforming <br>from print to digital?</h2>
+                <p style="color: gray;">A cup of chai/coffee and the morning <br>newspaper were synonymous with the Indian <br>start to the day. Newspapers were the town <br>criers, heralding the breaking news to <br>readers.
+                </p>
+                <h5>Read more...</h5>
+            </a>
+            </div>
+        </div>
+        <div class="section-7-c2">
+            <img src="https://blog.way2news.com/wp-content/uploads/2023/11/01-2.jpg" alt="">
+             <a href="" style="display: flex; justify-content: space-between;"> <h4 style="font-weight: 100; border-left: 5px solid #ffb327; padding-left: 10px;">by Way2News</h4><p style="margin-top: 25px; font-weight: 100;font-size:0.9rem; padding-right: 20px;">December 18, 2023</p></a>
+            <div class="section-7-a-content"> <a href="" >
+                <h2>Why Should Brands Switch to <br>Mobile-first Approach?</h2>
+                <p style="color: gray;">As your eyes flutter open, you instinctively <br>reach for your phone. It’s your alarm clock, <br>your news source, and your weather forecast <br>all in one. Your phone is the very first thing <br>that welcomes you to the world each day.
+                </p>
+                <h5>Read more...</h5>
+            </a></div>
+        </div>
+        <div class="section-7-c3">
+            <img src="https://blog.way2news.com/wp-content/uploads/2023/06/1_s-VGspApY3-1Pl8pGaWFbQ.jpg" alt="">
+              <a href="" style="display: flex; justify-content: space-between;"> <h4 style="font-weight: 100; border-left: 5px solid #ffb327; padding-left: 10px;">by Way2News</h4><p style="margin-top: 25px; font-weight: 100;font-size:0.9rem; padding-right: 20px;">December 18, 2023</p></a>
+            <div class="section-7-a-content">
+                 <a href="">
+                <h2>Native Content + Premium <br>Language Audience is Gold. How do <br>Brands target and where?</h2>
+                <p style="color: gray;">Have you ever wondered what it takes to tap <br>into the premium language audience base? <br>How do brands thrive tapping into such a <br>high-end consumer...
+                </p>
+                <h5>Read more...</h5>
+            </a>
+            </div>
+        </div>
+    </div>
+   </div>
+   <div class="section-8">
+    <h3>As featured in</h3>
+    <h1>Latest Updates from the Way2News</h1>
+    <div class="section-8-cards">
+        <div class="section-8-1">
+        <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/et-be-1.png" alt="">
+            <h4>Viacom18's Mansi Shah joins Way2News as <br>region head - West
+            <p>by CR Sukumar, Published - Jun 09, 2022</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/the-ec-1.png" alt="">
+            <h4>Hyperlocal news startup Way2News raises $14 <br>million in funding from existing backer <br>WestBridge, others
+            <p>by Ajay Rag, Published - SEP 17, 2024</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/tech-circle-1.png" alt="">
+            <h4>How Way2News is leveraging AI for faster, <br>smarter hyperlocal reporting
+            <p>by Shraddha Goled, Published - Aug 08, 2024</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/campaign-1.png" alt="">
+            <h4>24 hours with... Raju Vanapala
+            <p>by Campaign India, Published - JUL 25, 2024</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/thehindu-1.png" alt="">
+            <h4>Hyperlocal news app, Way2News, raises $16.75 <br>m
+            <p>by SPECIAL CORRESPONDENT, Published - JUNE 10, 2022</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/businessline-1.png" alt="">
+            <h4>Hyperlocal news app Way2News raises ₹130 cr <br>in Series-A
+            <p>by K V Kurmanath, Published - Jun 09, 2022</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/msn-1.png" alt="">
+            <h4>Way2News raises $16.75 million led by <br>WestBridge Capital
+            <p>by CR Sukumar, Published - Jun 09, 2022</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/yourstory-1.png" alt="">
+            <h4>[Funding alert] Short news app Way2News raises <br>$16.75M in Series A led by WestBridge Capital
+            <p>by Sujata Sangwan, Published - Jun 09, 2022</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/outlook-1.png" alt="">
+            <h4>Way2news Raises $16.75 Million In Series-A <br>Funding
+            <p>by Press Trust of India, Published - Jun 09, 2022</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/telangana-today-1.png" alt="">
+            <h4>Hyderabad-based Way2News raises Rs 130 crore
+            <p>by TELANGANA TODAY, Published - Jun 09, 2022</p></h4>
+        </div>
+    </div>
+    <div class="section-8-2">
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/stb18-1.png" alt="">
+            <h4>1 in 3 car buyers are likely to buy an electric <br>vehicle: Way2News survey
+            <p>by Storyboard18, Published - OCT 03, 2024</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/financial-express-1.png" alt="">
+            <h4>BrandWagon Chai pe Charcha with Way2News' <br>Raju Vanapala
+            <p>by Gopika Nair, Published - SEP 14, 2024</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/pti-1.png" alt="">
+            <h4>South India's Investment Landscape Shifts: Gold <br>Reigns, FDs Decline, Stocks Gain Momentum, <br>Finds Way2News Survey
+            <p>by PTI News, Published - Aug 01, 2024</p></h4>
+        </div>
+         <div class="section-8-comp" style="margin-bottom:0%;">
+            <img src="https://www.way2news.com/images/logos/twitter-1.png" alt="" style="width:225px; height:130px;">
+            <h4>IMPORTANT ANNOUNCEMENT !! We, at <br>Way2News, raised $16.75 million in funding from <br>@WestBridge_Cap Capital.
+            <p>by Way2News Twitter, Published - JUNE 10, 2022</p></h4>
+        </div>
+         <div class="section-8-comp" style="margin-top:6%;">
+            <img src="https://www.way2news.com/images/logos/mc-1.png" alt="">
+            <h4>Way2News raises $16.75 million led by <br>WestBridge Capital
+            <p>by CR Sukumar, Published - Jun 09, 2022</p></h4>
+        </div>
+         <div class="section-8-comp" style="margin-bottom:0px;">
+            <img src="https://www.way2news.com/images/logos/start-uphyd-1.png" alt="" style="height:150px;">
+            <h4>Vernacular short news app Way2News raises <br>$16.75 mn in Series-A round led by WestBridge <br>Capital
+            <p>by Tata Teja, Published - JUNE 09, 2022</p></h4>
+        </div>
+        <div class="section-8-comp" style="margin-top: 7%;">
+            <img src="https://www.way2news.com/images/logos/uniindia-1.png" alt="">
+            <h4>Hyderabad-based Way2News raises $16.75 <br>million in series-A round
+            <p>by Tata Teja, Published - JUNE 09, 2022</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/inc42-1.png" alt="">
+            <h4>Hyperlocal News App Way2News Bags $16.75 <br>Mn To Expand User Base In Southern States
+            <p>by Jaspreet Kaur, Published - JUNE 09, 2022</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/financial-express-1.png" alt="">
+            <h4>Way2news raises $16.75 million in Series A <br>funding
+            <p>by CR Sukumar, Published - Jun 09, 2022</p></h4>
+        </div>
+         <div class="section-8-comp">
+            <img src="https://www.way2news.com/images/logos/bizzbuzz-1.png" alt="">
+            <h4>Hyderabad based Way2News raises $16.75 <br>million, touted as top news app
+            <p>by CR Sukumar, Published - Jun 09, 2022</p></h4>
+        </div>
+    </div>
+    </div>
+    <button>Read More...</button>
+   </div>
+   <div class="section-9">
+    <h3>Loved by more than 20 million indians!</h3>
+    <div class="section-9-1">
+        <i class="fa-solid fa-arrow-left"></i>
+        <p>Very nice app u can get information on time very useful <br>for daily news readers and followers</p>
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </div>
+    <p style="font-weight: bold;">Mounika Kompally</p>
+    <img src="https://www.way2news.com/images/testi2.png" alt="">
+   </div>
+   <div class="section-10">
+    <div class="section-10-1">
+        <h1>Download <br>Way2News App Now</h1>
+        <h3>India is gravitating to short news. Why not read news in your <br>native language?</h3>
+    </div>
+    <div class="section-10-2">
+        <h3>Available on</h3>
+        <div class="section-10-2-1">
+            <img src="https://www.way2news.com/images/app-store2.png" alt="">
+            <img src="https://www.way2news.com/images/play-store2.png" alt="">
+        </div>
+    </div>
+   </div>
+   <div class="section-11">
+    <p>
+        Copyright @ 2024 Way2News Private Limited All rights reserved
+        <a href="">Terms & Conditons</a>
+        <a href="">Advertisement T&C</a>
+        <a href="">Payment Policy</a>
+        <a href="">Privacy-Policy</a>
+        <a href="" style="border-right: 0px;">Whistle Blower Policy Grievance</a>
+          <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+    </p>
+   </div>
+</body>
+</html>
